@@ -14,9 +14,9 @@ stable - master와 hotfix로부터 merge
 
 master - feature/issue로부터 merge
 
-feature/issue - master(working)로부터 checkout. 브랜치명은 feature-*, issue-* 형식으로 생성
+feature/issue - master(working)로부터 checkout. 브랜치명은 feature-(issue id), issue-(issue id) 형식으로 생성
 
-hotfix - stable로부터 checkout. 브랜치명은 hotfix-* 형식으로 생성
+hotfix - stable로부터 checkout. 브랜치명은 hotfix-(issue id) 형식으로 생성
 
 자세한 내용은 [Git branching Conventions](https://gist.github.com/digitaljhelms/4287848)를 참고
 
